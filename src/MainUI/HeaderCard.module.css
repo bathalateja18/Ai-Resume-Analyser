@@ -1,0 +1,53 @@
+#card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1fr;
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    "top    right1"
+    "middle right2"
+    "bottom right3";
+  justify-items: start;   /* every row starts at the exact same left edge */
+  align-content: start;
+  row-gap: 4px;
+
+  padding: 40px 24px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+#top,
+#middle,
+#bottom {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  justify-self: stretch;  /* fills the column while keeping the same start edge */
+  min-width: 0;
+}
+
+#top {
+  grid-area: top;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #6b7280;
+}
+
+#middle {
+  grid-area: middle;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111827;
+  overflow-wrap: anywhere;
+}
+
+#bottom {
+  grid-area: bottom;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #6b7280;
+  overflow-wrap: anywhere;
+}
