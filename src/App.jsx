@@ -6,18 +6,10 @@ import './App.css'
 
 let APP =()=>
 {
-  return(
-    <Fragment>
-      <div id="outer">
-         <div id="sideBar"></div>
-         <div id="main">
-           <Navbar/>
-           <Header/>
-         </div>
-      </div>
-
-    </Fragment>
-  )
+  return(<>
+  <h1>hi welcome </h1>
+  <p>Welcome to react project</p>
+  </>)
 }
 
 export default APP;
