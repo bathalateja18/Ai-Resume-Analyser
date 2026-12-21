@@ -6,9 +6,6 @@ const NavBar=()=>
 {
   
   const { theme, toggleTheme } = useTheme();
-  console.log("theam "+theme);
-  console.log("toggleTheme "+toggleTheme);
-
   const handleScroll = (id) => {
     const element = document.getElementById(id);
     if (element) {
@@ -27,9 +24,9 @@ const NavBar=()=>
       <div id={style.icons} onClick={toggleTheme}>
          <button>
            {theme === 'light' ? (
-            <SunFilled  />
-          ) : (
-            <MoonFilled />
+            <><SunFilled /><span>&nbsp;&nbsp;Light</span></>
+          ): (
+            <><MoonFilled /><span>&nbsp;&nbsp;Dark</span></>
           )}
          </button>
         </div>

@@ -12,8 +12,9 @@
 
   padding: 40px 24px;
   border-radius: 12px;
-  background-color: #ffffff;
-  border: 1px solid #e5e7eb;
+  background-color: var(--bg-cardPrimary);
+  
+  border: 1px solid var(--bg-hexGonBg2);
   box-sizing: border-box;
   min-width: 0;
 }
@@ -26,6 +27,7 @@
   text-align: left;
   justify-self: stretch;  /* fills the column while keeping the same start edge */
   min-width: 0;
+  
 }
 
 #top {
@@ -33,6 +35,7 @@
   font-size: 16px;
   line-height: 1.4;
   color: #6b7280;
+  color: var( --text-primary);
 }
 
 #middle {
@@ -42,6 +45,7 @@
   line-height: 1.2;
   color: #111827;
   overflow-wrap: anywhere;
+  color: var( --text-primary);
 }
 
 #bottom {
@@ -50,4 +54,5 @@
   line-height: 1.4;
   color: #6b7280;
   overflow-wrap: anywhere;
+  color: var( --text-primary);
 }

@@ -1,0 +1,18 @@
+#upload
+{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+    #upload
+    {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
