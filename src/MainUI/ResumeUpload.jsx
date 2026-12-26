@@ -8,7 +8,9 @@ const ResumeUpload=()=>
 
     return(
         <Fragment>
+            
             <div id={style.upload}>
+                
             <DragDrop/>
             <JobDescription/>
             </div>

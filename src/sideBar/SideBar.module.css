@@ -1,0 +1,224 @@
+#main
+{
+    /* background-color: aqua; */
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-areas: 
+    "header"
+    "navigation"
+    "profile";
+
+    grid-template-columns: auto;
+    grid-template-rows: 0.3fr 2fr 0.2fr ;
+}
+#header
+{
+    grid-area:  header;
+    /* border: 2px solid white; */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#header>#icon
+{
+    color: white;
+    width: 30%;
+    height: 100%;
+    
+    padding: 8px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 15px;
+
+}
+#header>#icon>#logo
+{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+#header>#content
+{
+    height: 100%;
+    width: 70%;
+    /* border: 2px solid rebeccapurple; */
+
+ 
+}
+#header>#content>h4{
+    font-size: 20px;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 35px;
+    /* padding-bottom: -10%; */
+    height: 100%;
+
+
+    
+}
+#header>#content>h4>p{
+    font-size: 17px;
+    grid-area: p;
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 40px;
+      display: flex;
+    align-items: start;
+    justify-content: start;
+}
+#navigation
+{
+    grid-area: navigation;
+    /* border: 2px solid white; */
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    row-gap: 10px;
+    width: 90%;
+     font-size: 28px;
+    }
+#navigation>#home
+{
+    /* border: 2px solid rebeccapurple; */
+    width: 75%;
+    text-align: start;
+   
+}
+#homeLink{
+    background-color: rgb(0,21,41);
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    text-align: start;
+    text-decoration: none;
+   
+
+}
+#navigation>#home :hover
+{
+    color: white;
+    background-color: rgb(25,44,62);
+    border-radius: 5px;
+
+    /* rgb(25,44,62) */
+}
+.active {
+  background-color: #007bff !important; /* Replace with your desired color */
+  color: #ffffff !important;
+}
+#navigation>#histore
+{
+     background-color: rgb(0,21,41);
+    border: none;
+    outline: none;
+    
+    width: 100%;
+   
+    
+    /* text-align: start; */
+}
+#histore
+{
+     background-color: rgb(0,21,41);
+     padding: 10px ;
+    border: none;
+    outline: none;
+     text-decoration: none;
+     color: white;
+   
+    /* color: white; */
+}
+#navigation>#histore>#histore:hover
+{
+ color: white;
+    background-color: rgb(25,44,62);
+    border-radius: 5px;
+}
+#navigation>#about
+{
+ width: 75%;
+text-align: start;
+}
+#aboutLink{
+    background-color: rgb(0,21,41);
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    text-align: start;
+    text-decoration: none;
+   
+}
+#navigation>#about>#aboutLink:hover{
+ color: white;
+    background-color: rgb(25,44,62);
+    border-radius: 5px;
+}
+
+#profile
+{
+    grid-area: profile;
+    /* border: 2px solid white; */
+    color: white;
+    border-top: 1px solid rgb(161, 159, 159);
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly ;
+    
+}
+#profile>#profileLogo
+{
+    width: 30%;
+    height: 70%;
+    /* border: 2px solid rebeccapurple; */
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    padding-right: 10px;
+}
+#profile>#profileLogo>span{
+    background-color: #007bff;
+   border-radius: 50px;
+   font-size: 30px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 50px;
+   width: 50px;
+}
+.active {
+    background-color: #007bff !important;
+    color: #ffffff !important;
+    border-radius: 10px !important;
+}
+#profile>#description
+{
+    height: 100%;
+    width: 70%;
+    /* border: 2px solid rebeccapurple; */
+    display: flex;
+    align-items: end;
+    justify-content: start;
+}
+#profile>#description>h4{
+    font-size: 23px;
+}
+#profile>#description p{
+    font-size: 15px;
+}

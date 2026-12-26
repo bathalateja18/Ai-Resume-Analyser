@@ -1,15 +1,16 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
-import {ThemeProvider} from '../src/ContextApi.jsx'
-import 'antd/dist/reset.css';
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
 
+import "./index.css";
+import "antd/dist/reset.css";
 
-createRoot(document.getElementById('root')).render(
+import App from "./App";
+import { ThemeProvider } from "./ContextApi";
+
+createRoot(document.getElementById("root")).render(
   <StrictMode>
-     <ThemeProvider>
+    <ThemeProvider>
       <App />
     </ThemeProvider>
-  </StrictMode>,
-)
+  </StrictMode>
+);

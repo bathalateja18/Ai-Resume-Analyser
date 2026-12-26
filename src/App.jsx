@@ -1,26 +1,14 @@
-import React, { Fragment } from "react";
-import Navbar from './MainUI/NavBar'
-import Header from "./MainUI/Header";
-import './App.css'
-import DragDrop from "./MainUI/DragDrop";
-import ResumeUpload from "./MainUI/ResumeUpload";
+import React from "react";
+import { RouterProvider } from "react-router-dom";
+import router from "./Router";
+import { useEffect } from "react";
 
-
-let APP =()=>
-{
-  return(
-    <Fragment>
-      <div id="outer">
-         <div id="sideBar"></div>
-         <div id="main">
-           <Navbar/>
-           <Header/>
-           <ResumeUpload/>
-         </div>
-      </div>
-
-    </Fragment>
-  )
+function App() {
+  useEffect(()=>{
+   document.title=`Ai Resume Analyser`
+  
+  },[0]) 
+  return <RouterProvider router={router} />;
 }
 
-export default APP;
+export default App;

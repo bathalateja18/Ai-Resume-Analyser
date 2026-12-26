@@ -1,0 +1,50 @@
+#main
+{
+    width: 680px;
+    height: 150px;
+    background-color: var(--bg-cardPrimary);
+    /* border: 2px solid royalblue; */
+    color: var(--text-primary);
+    border-radius: 20px;
+}
+#title{
+    height: 40%;
+    /* border: 2px solid dodgerblue; */
+    display: flex;
+
+    align-items: center;
+
+
+
+}
+#title span
+{
+    color: var(--featured-bg-color);
+    font-size: 23px;
+}
+#title h4
+{
+    font-size: 20px;
+    
+}
+#description
+{
+    width: 100%;
+    height: 60%;
+    /* border: 2px solid dodgerblue; */
+    text-align: start;
+    font-size: 18px;
+    line-height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+#content
+{
+    height: 100%;
+    width: 80%;
+    /* border: 2px solid rebeccapurple; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

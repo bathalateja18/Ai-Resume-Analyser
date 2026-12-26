@@ -2,7 +2,7 @@ import React from "react";
 import style from './NavBar.module.css'
 import { MoonFilled, SunFilled } from '@ant-design/icons'
 import {useTheme} from '../ContextApi'
-const NavBar=()=>
+const NavBar=({title,description})=>
 {
   
   const { theme, toggleTheme } = useTheme();
@@ -16,9 +16,9 @@ const NavBar=()=>
     <main id={style.main}>
 
     <div id={style.dashboard}>
-      <h3>DashBoard</h3>
+      <h3>{title}</h3>
      
-      <p>Upload a resume and compare it againist your target role</p>
+      <p>{description}</p>
     </div>
      <div id={style.changeTheme}>
       <div id={style.icons} onClick={toggleTheme}>
