@@ -1,6 +1,8 @@
 import { Outlet } from "react-router-dom";
 import SideBar from "./sideBar/SideBar";
 import "./App.css";
+import "./responsive.css";
+import MobileBottomNav from "./sideBar/MobileBottomNav";
 
 function Layout() {
   return (
@@ -10,9 +12,11 @@ function Layout() {
         <SideBar />
       </div>
 
-      <div id="main">
+      <main id="main">
         <Outlet />
-      </div>
+      </main>
+
+      <MobileBottomNav />
 
     </div>
   );

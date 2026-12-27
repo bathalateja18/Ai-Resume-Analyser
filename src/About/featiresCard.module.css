@@ -1,50 +1,11 @@
-#main
-{
-    width: 680px;
-    height: 150px;
-    background-color: var(--bg-cardPrimary);
-    /* border: 2px solid royalblue; */
-    color: var(--text-primary);
-    border-radius: 20px;
+#main {
+  width: 100%; min-height: 150px; height: auto; box-sizing: border-box;
+  padding: 16px 18px; background-color: var(--bg-cardPrimary);
+  color: var(--text-primary); border-radius: 16px;
 }
-#title{
-    height: 40%;
-    /* border: 2px solid dodgerblue; */
-    display: flex;
-
-    align-items: center;
-
-
-
-}
-#title span
-{
-    color: var(--featured-bg-color);
-    font-size: 23px;
-}
-#title h4
-{
-    font-size: 20px;
-    
-}
-#description
-{
-    width: 100%;
-    height: 60%;
-    /* border: 2px solid dodgerblue; */
-    text-align: start;
-    font-size: 18px;
-    line-height: 28px;
-    display: flex;
-    align-items: center;
-    justify-content: start;
-}
-#content
-{
-    height: 100%;
-    width: 80%;
-    /* border: 2px solid rebeccapurple; */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
+#title { min-height: 48px; display: flex; align-items: center; gap: 10px; }
+#title span { color: var(--featured-bg-color); font-size: 23px; flex-shrink: 0; }
+#title h4 { font-size: 17px; margin: 0; text-align: left; }
+#description { width: 100%; text-align: left; font-size: 14px; line-height: 1.6; }
+#content { width: 100%; }
+#content p { margin: 8px 0 0; }

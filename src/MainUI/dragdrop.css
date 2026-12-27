@@ -3,8 +3,9 @@
 
 .resume-card {
   width: 100%;
-  max-width: 670px;
-  height: 440px;
+  max-width: none;
+  min-height: 440px;
+  height: auto;
   box-sizing: border-box;
 
   
@@ -310,4 +311,13 @@
     padding: 4px 7px;
     font-size: 10px;
   }
+}
+
+@media (max-width: 480px) {
+  .resume-card { min-height: 420px; padding: 16px; }
+  .resume-dragger.ant-upload-wrapper .ant-upload-drag { height: 170px !important; }
+  .simulation { align-items: flex-start; flex-direction: column; }
+  .simulation-buttons { width: 100%; }
+  .simulation-buttons button { flex: 1; }
+  .file-name { overflow-wrap: anywhere; }
 }

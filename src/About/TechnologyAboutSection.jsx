@@ -58,7 +58,7 @@ const TechnologyAboutSection=()=>
                 <div id={style.cardsSection}>
                     <div id={style.cardscontainer}>
                       {technologyStack.map((card) => (
-                     <div class ={style.cards} key={card.id}>
+                     <div className={style.cards} key={card.id}>
                          <TechnologyCard title={card.title} language={card.language} description={card.description} />
                         </div>
                       ))}
