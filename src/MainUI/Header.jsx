@@ -9,7 +9,7 @@ const Header=()=>
             <div id={style.cards}>
                 <HeaderCard top="Supported Formats" middle="PDF & DOCX" bottom="Max file size 5 MB per upload"/>
                 <HeaderCard top="Recent Match Average" middle="80%" bottom="Accross five evaluated resumes"/>
-                <HeaderCard top="Last Evaluation" middle="DEC 19, 2026" bottom="Alex_Chen_Resume"/>
+                <HeaderCard top="Last Evaluation" middle="DEC 19, 2026" bottom="Teja_Bathal_Resume"/>
             </div>
         </Fragment>
     )
