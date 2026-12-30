@@ -15,6 +15,7 @@ function Layout() {
       <main id="main">
         <Outlet />
       </main>
+     
 
       <MobileBottomNav />
 

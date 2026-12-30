@@ -1,74 +1,85 @@
 # AI Resume Analyzer – Career Intelligence
 
-An intelligent and responsive web application designed to help job seekers evaluate their resumes against specific job descriptions, identify skill gaps, and improve their resumes with AI-powered suggestions.
+An AI-powered resume analysis application designed to help job seekers evaluate their resumes against job descriptions, identify skill gaps, and receive actionable suggestions to improve their resumes.
+
+The project currently focuses on building a modern, responsive frontend interface using React.js. Backend integration and database connectivity are planned for the next development phase.
 
 ## 🚀 Project Overview
 
-**AI Resume Analyzer** is a web-based application that aims to simplify the resume evaluation process.
+AI Resume Analyzer helps users understand how well their resumes align with a particular job role.
 
-Users can upload their resumes, provide a job description, and receive an analysis of how well their resume aligns with the targeted role.
+Users can upload a resume, provide a job description, and view an analysis dashboard containing:
 
-The application provides an intuitive dashboard to visualize evaluation results, identify missing skills, review improvement suggestions, and track previous resume analyses.
+- Overall resume match score.
+- Matching technical skills.
+- Missing skills.
+- Resume strengths.
+- AI-powered improvement suggestions.
 
-This repository contains the frontend UI developed using React.js.
+The goal is to provide an intuitive platform that makes resume evaluation easier and helps candidates improve their job application readiness.
 
-## ✨ Key Features
+## ✨ Features
 
 ### 1. Dashboard
-- Clean and modern dashboard interface.
-- Resume upload section.
-- Job description input section.
-- Analysis initiation and loading states.
-- Summary cards for displaying analysis insights.
+- Modern and user-friendly dashboard.
+- Resume upload interface.
+- Job description input.
+- Analysis initiation interface.
+- Responsive dashboard layout.
 
 ### 2. Resume Upload
-- Supports PDF and DOCX resume formats.
+- PDF and DOCX file format support.
 - File validation and upload feedback.
-- User-friendly upload interface.
+- Simple drag-and-drop upload experience.
 
-### 3. AI-Powered Resume Analysis
-- Resume and job description comparison.
-- Overall resume match score.
-- Matching and missing skills identification.
-- AI-generated resume improvement suggestions.
-- Resume strengths and areas for improvement.
+### 3. Resume Analysis Dashboard
+- Circular progress indicator for resume match percentage.
+- Dynamic score visualization from 0–100.
+- Matching skills identification.
+- Missing skills identification.
+- Resume strengths overview.
+- AI improvement suggestions with impact levels.
 
 ### 4. Analysis History
-- View previously analyzed resumes.
-- Display resume filenames, analysis dates, and match scores.
-- Search evaluations by resume filename.
-- Reopen detailed analysis reports.
+- View previous resume analysis records.
+- Display resume filenames and match scores.
+- Search analysis records.
+- Access previous reports.
 - Delete individual history records.
 - Store the latest five analysis records using browser localStorage.
 
-### 5. User Interface
-- Responsive design for desktop, tablet, and mobile devices.
-- Light and dark theme support.
-- Sidebar navigation for desktop.
-- Bottom navigation for mobile devices.
-- Reusable React components.
-- CSS Modules for component-level styling.
+### 5. Responsive User Interface
+- Desktop, tablet and mobile support.
+- Sidebar navigation on desktop.
+- Bottom navigation on mobile.
+- Responsive dashboard cards.
+- Mobile-friendly resume upload and analysis sections.
 
-### 6. About Page
-- Application overview.
-- Project features and capabilities.
-- Information about the technologies used.
+### 6. Theme Support
+- Light theme.
+- Dark theme.
+- Theme management using React Context API.
+
+### 7. Backend Development Announcement
+- Scrolling announcement indicating that backend integration is under development.
+- Informs users that some analysis features currently use sample data.
 
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | React.js | Frontend development |
-| JavaScript | Application logic |
+| JavaScript (ES6+) | Application logic |
 | Ant Design | UI components |
-| React Router DOM | Client-side navigation |
-| React Icons | Icons |
-| CSS3 | Styling and responsive layouts |
+| React Router DOM | Navigation and routing |
+| React Icons | Icon integration |
+| React Circular Progressbar | Match score visualization |
+| CSS3 | Styling and responsive design |
 | CSS Modules | Component-level styling |
 | Context API | Theme management |
 | localStorage | Local analysis history |
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 Ai-Resume-Analyser/
@@ -77,14 +88,20 @@ Ai-Resume-Analyser/
 │
 ├── src/
 │   ├── components/
-│   │
-│   ├── sideBar/
+│   │   ├── DevelopmentMarquee.jsx
+│   │   └── DevelopmentMarquee.module.css
 │   │
 │   ├── MainUI/
 │   │
 │   ├── AnalyseHistory/
 │   │
+│   ├── ResumeAnalyse/
+│   │   ├── ResumeAnalyse.jsx
+│   │   └── ResumeAnalyse.module.css
+│   │
 │   ├── About/
+│   │
+│   ├── sideBar/
 │   │
 │   ├── context/
 │   │
@@ -97,7 +114,7 @@ Ai-Resume-Analyser/
 └── README.md
 ```
 
-*The structure above is a high-level representation. Refer to the actual source folders for the complete component organization.*
+*This is a simplified representation of the project structure.*
 
 ## ⚙️ Installation and Setup
 
@@ -107,33 +124,35 @@ Ai-Resume-Analyser/
 - npm
 - Git
 
-### Step 1: Clone the repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/bathalateja18/Ai-Resume-Analyser.git
 ```
 
-### Step 2: Navigate to the project directory
+### 2. Navigate to the project directory
 
 ```bash
 cd Ai-Resume-Analyser
 ```
 
-### Step 3: Install dependencies
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-### Step 4: Start the development server
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-### Step 5: Open the application
+### 5. Open the application
 
-Open the local development URL displayed in your terminal, usually:
+Visit the local development URL displayed in your terminal.
+
+Usually:
 
 ```text
 http://localhost:5173
@@ -141,34 +160,70 @@ http://localhost:5173
 
 ## 📱 Responsive Design
 
-The application is designed to provide a consistent experience across different screen sizes.
+The application is designed to adapt to different screen sizes.
 
-- **Desktop:** Sidebar navigation, dashboard cards, and structured analysis tables.
-- **Tablet:** Adaptive layouts with optimized spacing and component sizing.
-- **Mobile:** Bottom navigation, stacked cards, full-width input elements, and mobile-friendly history views.
+| Device | UI Experience |
+|---|---|
+| Desktop | Sidebar navigation and multi-column dashboard |
+| Tablet | Adaptive card layouts and optimized spacing |
+| Mobile | Bottom navigation and vertically stacked sections |
 
-## 🔮 Future Enhancements
+## 🔮 Future Enhancements – Phase 2
 
-The following features are planned for the next development phase:
+The next development phase will focus on backend integration and persistent user data.
 
-- User registration and login.
-- Spring Security-based authentication.
-- MySQL database integration.
-- Individual user profile management.
-- Persistent user-specific analysis history.
-- Backend-powered resume analysis.
-- Secure storage and management of analysis reports.
-- Search and filtering through historical evaluations.
+### Backend Development
+- Spring Boot REST API integration.
+- Resume text extraction using Apache Tika.
+- PDF and DOCX processing.
+- Gemini API integration for AI-powered resume analysis.
+- Dynamic analysis results from backend APIs.
+
+### Database Integration
+- MySQL database connectivity.
+- Spring Data JPA and Hibernate.
+- Persistent resume analysis history.
+- User-specific analysis records.
+
+### Authentication and User Management
+- User registration.
+- User login and logout.
+- Spring Security authentication.
+- Individual user profiles.
+- Secure user data management.
+
+### Additional Improvements
+- Persistent analysis reports.
+- Search and filtering of analysis history.
+- Downloadable PDF analysis reports.
+- Improved error handling and API response management.
 
 ## 🎯 Project Objective
 
-The objective of this project is to build a practical AI-powered career assistance application that helps job seekers understand their resume's relevance to job opportunities and make data-driven improvements.
+The objective of this project is to develop a practical AI-powered career assistance application that helps job seekers evaluate their resumes against job descriptions and identify opportunities for improvement.
+
+The project also demonstrates frontend development, reusable component architecture, responsive UI design, state management, and planned full-stack integration.
+
+## 📌 Project Status
+
+<escape>Frontend UI:</escape> Development in progress / UI implemented.
+
+<escape>Backend:</escape> Under development.
+
+<escape>Database:</escape> Planned for Phase 2.
+
+<escape>Authentication:</escape> Planned for Phase 2.
+
+## 👨‍💻 Author
+
+**Teja Bathala**
+
+GitHub: [bathalateja18](https://github.com/bathalateja18)
+
+Project Repository: [AI Resume Analyzer](https://github.com/bathalateja18/Ai-Resume-Analyser)
 
 ---
 
-**Project Name:** AI Resume Analyzer – Career Intelligence  
-**Category:** Full Stack Web Application  
-**Frontend:** React.js  
-**Status:** Frontend UI Development / Backend Integration Planned
+*AI Resume Analyzer – Career Intelligence*
 
-Developed as a portfolio project to demonstrate frontend development, component-based architecture, responsive UI design, and full-stack application development skills.
+**Building smarter resumes for better career opportunities.**

@@ -1,5 +1,6 @@
 
 import React, { useState } from 'react';
+import { NavLink, useNavigate } from 'react-router-dom';
 import { Card, Input, Button } from 'antd';
 import { IoSparklesOutline } from "react-icons/io5";
 import './JobDescription.css';
@@ -7,14 +8,19 @@ import './JobDescription.css';
 const { TextArea } = Input;
 
 const JobDescription = () => {
+   const navigate = useNavigate();
+      // Navigate to Home
+    const handleNewAnalysis = () => {
+      navigate("/resumeAnalyse");
+    };
   const [jobDescription, setJobDescription] = useState('');
-
+ 
   const handleAnalyze = () => {
     if (!jobDescription.trim()) {
       alert('Please enter a job description');
       return;
     }
-
+   handleNewAnalysis()
     console.log('Analyzing Job Description:', jobDescription);
 
     // Connect your Spring Boot backend API here
@@ -60,14 +66,17 @@ const JobDescription = () => {
           Estimated analysis time: ~3 seconds
         </span>
 
-        <Button
-          type="primary"
-          icon={<IoSparklesOutline  size={16} />}
-          onClick={handleAnalyze}
-          className="analyze-button"
-        >
-          Analyze Resume
-        </Button>
+       
+         
+           <Button
+             type="primary"
+             icon={<IoSparklesOutline  size={16} />}
+             onClick={handleAnalyze}
+             className="analyze-button"
+           >
+             Analyze Resume
+           </Button>
+     
 
       </div>
 

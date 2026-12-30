@@ -4,6 +4,7 @@ import Layout from "./Layout";
 import LandingPage from "./MainUI/LandingPage";
 import AboutMainUI from "./About/AboutMainUI";
 import AnalyseHistoryMainUI from "./AnalyseHistory/AnalyseHistoryMainUI";
+import ResumeAnalyse from "./ResumeAnalyse/ResumeAnalyse";
 
 const router = createBrowserRouter([
   {
@@ -21,6 +22,10 @@ const router = createBrowserRouter([
       {
         path: "analyseHistory",
         element: <AnalyseHistoryMainUI />
+      },
+      {
+        path:"resumeAnalyse",
+        element: <ResumeAnalyse/>
       }
     ]
   }
