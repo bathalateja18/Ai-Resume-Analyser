@@ -2,6 +2,7 @@ import NavBar from "../MainUI/NavBar";
 import AboutSectionHeader from "./AboutSectionHeader";
 import AboutFeaturesSection from "./AboutFeaturesSection";
 import TechnologyAboutSection from "./TechnologyAboutSection";
+import DevelopmentMarquee from "../components/DevelopmentMarquee";
 
 const AboutMainUI = () => {
   return (
@@ -10,6 +11,7 @@ const AboutMainUI = () => {
         title="About"
         description="Architecture, Capabilities, and technology stack"
       />
+      <DevelopmentMarquee/>
       <AboutSectionHeader />
       <AboutFeaturesSection />
       <TechnologyAboutSection />

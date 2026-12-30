@@ -14,6 +14,7 @@ import {
 
 import SearchBar from "./SearchBar";
 import style from "./AnalyseHistoryMainUI.module.css";
+import DevelopmentMarquee from "../components/DevelopmentMarquee";
 
 const AnalyseHistoryMainUI = () => {
   const navigate = useNavigate();
@@ -93,7 +94,7 @@ const AnalyseHistoryMainUI = () => {
 
       {/* Page Header */}
        <NavBar  title="Analysis History" description="Review past resume evaluations and reopen detailed reports" />
-
+      <DevelopmentMarquee/>
       {/* Toolbar */}
       <section className={style.toolbar}>
 

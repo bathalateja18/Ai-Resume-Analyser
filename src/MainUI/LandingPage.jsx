@@ -5,6 +5,7 @@ import NavBar from "./NavBar";
 import Header from "./Header";
 import ResumeUpload from "./ResumeUpload";
 import './LandingPage.css'
+import DevelopmentMarquee from "../components/DevelopmentMarquee";
 
 const LandingPage = () => {
   return (
@@ -14,6 +15,7 @@ const LandingPage = () => {
         title="Dashboard"
         description="Upload a resume and compare it against your target role"
       />
+      <DevelopmentMarquee/>
 
       <Header />
 
