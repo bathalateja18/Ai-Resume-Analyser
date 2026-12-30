@@ -155,7 +155,7 @@ Visit the local development URL displayed in your terminal.
 Usually:
 
 ```text
-ai-resume-analyser-phi.vercel.app
+ai-resume-analyser-phi.vercel.appsh 
 ```
 
 ## 📱 Responsive Design
